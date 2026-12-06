@@ -1,4 +1,26 @@
 {
-    "schema": 1,
-    "themes": []
+  "schema": 1,
+  "themes": [
+    {
+      "id": "steins-gate",
+      "name": "Steins;Gate",
+      "author": "temidaradev",
+      "description": "",
+      "vars": {
+        "accent": "#ff9e2c",
+        "accent-alt": "#e0821a",
+        "accent-deep": "#4a2a10",
+        "accent-soft": "#ffb35c",
+        "bg": "#0a0604",
+        "danger": "#e8452c",
+        "highlight": "#5fd4e0",
+        "highlight-dark": "#3a9fb0",
+        "progress": "#ff9e2c",
+        "raised": "#140c06",
+        "surface": "#5a4330",
+        "text": "#ffdcae",
+        "text-muted": "#a88760"
+      }
+    }
+  ]
 }
